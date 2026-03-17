@@ -1,0 +1,126 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700&family=Playfair+Display:wght@500;600&display=swap');
+
+:root {
+    --bg: #f8f7f5;
+    --text: #151515;
+    --muted: #6c6c6c;
+    --accent: #2f3a52;
+    --line: #e6e2db;
+}
+
+body {
+    font-family: 'Manrope', sans-serif;
+    background: var(--bg);
+    color: var(--text);
+}
+
+h1, h2, h3, h4 {
+    font-family: 'Playfair Display', serif;
+}
+
+.mag-card {
+    background: #fff;
+    border: 1px solid var(--line);
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.mag-card:hover {
+    transform: translateY(-6px) scale(1.01);
+    box-shadow: 0 20px 45px rgba(15, 15, 15, 0.12);
+}
+
+.fade-up {
+    opacity: 0;
+    transform: translateY(25px);
+    transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+.fade-up.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.nav-blur {
+    backdrop-filter: blur(14px);
+    background: rgba(248, 247, 245, 0.85);
+}
+
+.carousel-slide {
+    display: none;
+}
+
+.carousel-slide.active {
+    display: grid;
+}
+
+.badge {
+    border: 1px solid var(--line);
+    color: var(--accent);
+    font-size: 0.75rem;
+    padding: 0.35rem 0.75rem;
+    border-radius: 999px;
+}
+
+.input-field {
+    border: 1px solid var(--line);
+    background: #fff;
+    padding: 0.75rem 1rem;
+    border-radius: 999px;
+    width: 100%;
+}
+
+.button-primary {
+    background: var(--accent);
+    color: #fff;
+    padding: 0.75rem 1.5rem;
+    border-radius: 999px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.button-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 24px rgba(47, 58, 82, 0.25);
+}
+
+.footer-link {
+    color: var(--muted);
+}
+
+.footer-link:hover {
+    color: var(--accent);
+}
+
+.tag-pill {
+    background: #f0ede7;
+    color: var(--accent);
+    padding: 0.25rem 0.8rem;
+    border-radius: 999px;
+    font-size: 0.75rem;
+}
+
+.article-content p {
+    margin-bottom: 1.25rem;
+    color: #3f3f3f;
+    line-height: 1.8;
+}
+
+.lightbox {
+    position: fixed;
+    inset: 0;
+    background: rgba(10, 10, 10, 0.75);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    z-index: 60;
+}
+
+.lightbox.active {
+    display: flex;
+}
+
+.lightbox img {
+    max-width: 90%;
+    max-height: 80vh;
+    border-radius: 24px;
+    box-shadow: 0 24px 48px rgba(0, 0, 0, 0.35);
+}
